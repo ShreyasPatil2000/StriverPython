@@ -1,5 +1,5 @@
 class Solution:
-    def printNumber(self, n):
+    def printNumber(self, n: int)->int:
         self.n = int(input())
         print(self.n)
     

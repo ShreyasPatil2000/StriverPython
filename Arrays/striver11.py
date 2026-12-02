@@ -22,3 +22,5 @@ class Solution:
 if __name__ == "__main__":
     ob = Solution()
     print(ob.longestSubarray([1, -1, 0], 0))
+    
+# Time Complexity: O(N) Space Complexity: O(N)
