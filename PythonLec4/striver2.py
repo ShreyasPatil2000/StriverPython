@@ -13,6 +13,6 @@ class Solution:
         else:
             return r_num
 
-if __name__ == "__main__":    
+if __name__ == "__main__":
     ob = Solution()
     print(ob.reverseNumber(9243))
