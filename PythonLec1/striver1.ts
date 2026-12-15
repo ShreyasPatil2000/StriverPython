@@ -1,13 +1,13 @@
 class Solution {
-    print(n: number | string): void {            
-        console.log(n);
+    print(n: number | string): number | string {            
+        return n;
     }
 }
 
 const ob = new Solution();
 let name: string = 'skndasd';
-ob.print(name);
-ob.print(23);
+console.log(ob.print(name));
+console.log(ob.print(23));
 
 export {};
 

@@ -1,12 +1,12 @@
 class Solution {
     print(n) {            
-        console.log(n);
+        return n;
     }
 }
 
 const ob = new Solution();
 ob.name = 'skndasd';
-ob.print(name);
+console.log(ob.print(name));
 
 // Constructor use case
 // class Solution {

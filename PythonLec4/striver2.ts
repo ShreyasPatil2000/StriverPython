@@ -1,5 +1,5 @@
 class Solution {
-    reverseNumber(n: number): void {
+    reverseNumber(n: number): number {
         let c_num: number = n; 
         let r_num: number = 0;
         if(n < 0) 
@@ -10,13 +10,13 @@ class Solution {
             c_num = Math.floor(c_num/10);
         }
         if(n < 0)
-            console.log(-r_num);
+            return -r_num;
         else 
-            console.log(r_num);
+            return r_num;
     }
 }
 
-const ob = new Solution()
-ob.reverseNumber(9243)
+const ob = new Solution();
+console.log(ob.reverseNumber(9243));
 
 export {}
