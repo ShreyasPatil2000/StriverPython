@@ -1,0 +1,11 @@
+class Solution {
+    printNumbers(n) {
+        if (n === 0) 
+            return;
+        console.log(n);
+        this.printNumbers(n - 1);
+    }
+}
+        
+const ob = new Solution();
+ob.printNumbers(7);
